@@ -1,0 +1,15 @@
+services:
+  slskd:
+    image: slskd/slskd
+    container_name: slskd
+    ports:
+      - "5030:5030"
+      - "50300:50300"
+    environment:
+      - SLSKD_REMOTE_CONFIGURATION=true
+      - SLSKD_APP_DIR=/app
+    volumes:
+      - ./slskd-data:/app
+      - ./downloads:/downloads
+      - "E:/Música/Soulseek - compartilhamento:/shares:ro"
+    restart: unless-stopped

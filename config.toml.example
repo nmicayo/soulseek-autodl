@@ -1,0 +1,21 @@
+[discogs]
+token = "SEU_DISCOGS_TOKEN_AQUI"
+username = "seu_usuario_discogs"
+
+[slskd]
+url = "http://localhost:5030"
+username = "slskd"
+password = "sua_senha_slskd"
+
+[preferences]
+# Ordem de preferência de formato (primeiro = maior prioridade)
+formats = ["flac", "mp3"]
+min_bitrate = 320
+# Preferir baixar álbum completo a faixas avulsas
+prefer_albums = true
+# Limiar de similaridade mínima (0.0 a 1.0) para aceitar um match
+min_match_score = 0.6
+# Quantas vezes retentar releases não encontradas antes de desistir
+max_retries = 3
+# Intervalo em horas para re-sync da wantlist
+sync_interval_hours = 6
